@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rockii Builder Shopify Harness</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f2f0e9; margin: 0; padding: 20px; }
+    #rockii-builder-root { border: 1px dashed #ccc; min-height: 300px; }
+  </style>
+</head>
+<body>
+  <h1>Shopify IIFE Test</h1>
+  <div id="rockii-builder-root"></div>
+  <script src="./dist/rockii-builder.iife.js"></script>
+  <script>
+    window.RockiiBuilder.mount(
+      document.getElementById('rockii-builder-root'),
+      {
+        productId: 123,
+        productVariants: [],
+        beadLibrary: [],
+      }
+    );
+  </script>
+</body>
+</html>
